@@ -1,5 +1,9 @@
 # Cross-language Search
 
+<!-- project-navigation:start -->
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md)
+<!-- project-navigation:end -->
+
 A local German-to-English search lab comparing lexical BM25 with translation expansion learned from a small parallel corpus.
 
 ## Run locally
