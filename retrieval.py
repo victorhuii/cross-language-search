@@ -2,6 +2,9 @@
 from collections import Counter,defaultdict
 import math,re
 STOP=set('the a an and or is are was were of in on to for by with from as at that this it its be has have der die das ein eine und oder ist sind war waren von im in auf zu für mit des den dem als es sich'.split())
+def record_lines(raw):
+ lines=raw.decode('utf-8').split('\n')
+ return lines[:-1] if lines[-1]=='' else lines
 def tokens(text):return [w for w in re.findall(r'[^\W_]+',text.casefold(),flags=re.UNICODE) if len(w)>1 and w not in STOP]
 class BM25:
  def __init__(self,documents):

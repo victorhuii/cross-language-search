@@ -1,18 +1,18 @@
 from collections import Counter,defaultdict
 import hashlib,json,pickle,platform,time
 import numpy as np
-from retrieval import BM25,tokens,align,expand,quality
+from retrieval import BM25,tokens,align,expand,quality,record_lines
 from lab import ROOT
 
 def main():
  if (ROOT/'runtime/evaluation-ledger.json').exists():raise SystemExit('Evaluation already recorded; use a disclosed separate checkout for replication')
  data=ROOT/'runtime/data';documents={}
- for line in (data/'devel.docs').read_text().splitlines():
+ for line in record_lines((data/'devel.docs').read_bytes()):
   key,text=line.split('\t',1)
   if key in documents:raise ValueError('Duplicate document ID')
   documents[key]=text
  print('indexing',len(documents),'documents',flush=True);index=BM25(documents)
- english=(data/'bitext.en').read_text().splitlines();german=(data/'bitext.de').read_text().splitlines()
+ english=record_lines((data/'bitext.en').read_bytes());german=record_lines((data/'bitext.de').read_bytes())
  if len(english)!=len(german):raise ValueError('Parallel sentence lengths differ')
  pairs=[]
  for de,en in zip(german,english):
@@ -20,11 +20,11 @@ def main():
   if len(pairs)==2000:break
  print('aligning',len(pairs),'pairs',flush=True);table=align(pairs)
  judgments=defaultdict(dict)
- for line in (data/'devel.qrel').read_text().splitlines():
+ for line in record_lines((data/'devel.qrel').read_bytes()):
   qid,_,doc,grade=line.split();grade=int(grade)
   if doc in documents:judgments[qid][doc]=max(grade,judgments[qid].get(doc,0))
  queries={};seen=set()
- for line in (data/'devel.queries').read_text().splitlines():
+ for line in record_lines((data/'devel.queries').read_bytes()):
   qid,text=line.split('\t',1);key=' '.join(tokens(text))
   if key and key not in seen and any(g>0 for g in judgments[qid].values()):queries[qid]=text;seen.add(key)
  order=np.random.default_rng(42).permutation(sorted(queries));selected=order[:200]

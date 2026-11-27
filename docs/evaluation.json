@@ -1,0 +1,3113 @@
+{
+  "summary": "20,163 documents; 2,000 alignment pairs; 100 development and 100 held-out queries. No embeddings or paid API.",
+  "table": [
+    [
+      "Method",
+      "Recall@10",
+      "nDCG@10",
+      "Median ms"
+    ],
+    [
+      "lexical",
+      0.2786,
+      0.2744,
+      0.92
+    ],
+    [
+      "translation",
+      0.3094,
+      0.2845,
+      16.37
+    ]
+  ],
+  "figure": "/docs/assets/evaluation.png",
+  "source": {
+    "files": {
+      "devel.docs": {
+        "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/clir/devel.docs",
+        "sha256": "c2f5730d70f8f907d526b9ae3293f2e2d53eb80a2440772cf3d4fe1e7ae04b48",
+        "bytes": 43904340
+      },
+      "devel.queries": {
+        "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/clir/devel.queries",
+        "sha256": "765118510d5763a2580765b2f470f70bc24c9eab28e94363b6dc822c5718d0d3",
+        "bytes": 1642785
+      },
+      "devel.qrel": {
+        "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/clir/devel.qrel",
+        "sha256": "08e496817f16767c82888d4df558f503650397a092a89fb933126eadf65b39c7",
+        "bytes": 2484690
+      },
+      "bitext.en": {
+        "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/clir/bitext.en",
+        "sha256": "5fe3bdaed509679617cfb92789f9c4b0366515e6b875aad387c27fcec8c6b0e4",
+        "bytes": 1680588
+      },
+      "bitext.de": {
+        "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/clir/bitext.de",
+        "sha256": "ccb0c65d74a7a35eda7470b1ca53e45c926454da4ad83b7cf4f8f75b75ad65e7",
+        "bytes": 1990340
+      }
+    },
+    "cached_utc": "2026-11-27T22:04:59.246902+00:00"
+  },
+  "documents": 20163,
+  "parallel_pairs": 2000,
+  "eligible_queries": 5870,
+  "seed": 42,
+  "query_split": {
+    "development": [
+      "2087351",
+      "6669138",
+      "7034395",
+      "262538",
+      "4541",
+      "1865528",
+      "330085",
+      "201826",
+      "4191498",
+      "2754603",
+      "1911861",
+      "314046",
+      "6562622",
+      "671523",
+      "2547760",
+      "225358",
+      "6046693",
+      "2414416",
+      "1428577",
+      "2159343",
+      "238884",
+      "3802430",
+      "7637257",
+      "21300",
+      "991317",
+      "795276",
+      "5766045",
+      "849548",
+      "60790",
+      "7517090",
+      "2050376",
+      "7190321",
+      "367119",
+      "399223",
+      "61109",
+      "234039",
+      "1334089",
+      "1427352",
+      "114270",
+      "1299540",
+      "91315",
+      "3302512",
+      "7780253",
+      "4386005",
+      "5099255",
+      "1228783",
+      "4343862",
+      "1084033",
+      "3436278",
+      "99080",
+      "513007",
+      "5101206",
+      "1696581",
+      "3090090",
+      "4407013",
+      "7957459",
+      "3399928",
+      "7065259",
+      "262201",
+      "4171912",
+      "350292",
+      "2841086",
+      "798373",
+      "801618",
+      "4341889",
+      "7317727",
+      "1480440",
+      "4958346",
+      "446310",
+      "3589323",
+      "1102709",
+      "6937107",
+      "1264863",
+      "4238061",
+      "7143732",
+      "6010354",
+      "176743",
+      "6790177",
+      "3447318",
+      "2023874",
+      "6327663",
+      "316302",
+      "320",
+      "7845793",
+      "232068",
+      "7664349",
+      "4619320",
+      "735182",
+      "1952652",
+      "1183283",
+      "1886729",
+      "2051133",
+      "3980283",
+      "68674",
+      "343758",
+      "5436840",
+      "90476",
+      "5737912",
+      "6367867",
+      "2591622"
+    ],
+    "test": [
+      "3066400",
+      "5918329",
+      "271102",
+      "6800229",
+      "6584354",
+      "1854300",
+      "1864948",
+      "1998540",
+      "7061170",
+      "309823",
+      "11734",
+      "7404162",
+      "6555358",
+      "768073",
+      "173421",
+      "124793",
+      "487332",
+      "470292",
+      "6744997",
+      "47314",
+      "2926941",
+      "5551949",
+      "1689249",
+      "935011",
+      "973171",
+      "548714",
+      "49368",
+      "2712206",
+      "4465000",
+      "158642",
+      "2000805",
+      "5281641",
+      "2962373",
+      "271288",
+      "2743037",
+      "2104973",
+      "3004401",
+      "3171915",
+      "221565",
+      "631782",
+      "7958710",
+      "85034",
+      "6180755",
+      "86842",
+      "5623683",
+      "1230824",
+      "89211",
+      "1118",
+      "332414",
+      "1755462",
+      "3106732",
+      "572764",
+      "1750773",
+      "1265657",
+      "1706818",
+      "5554437",
+      "2803249",
+      "1661236",
+      "736272",
+      "6461942",
+      "716685",
+      "2939956",
+      "5198704",
+      "1506320",
+      "4614083",
+      "2995882",
+      "3667241",
+      "73854",
+      "6797184",
+      "7307091",
+      "2045780",
+      "7972619",
+      "1071487",
+      "374101",
+      "102472",
+      "98789",
+      "57564",
+      "6212891",
+      "4422411",
+      "3148524",
+      "7810769",
+      "6036450",
+      "335431",
+      "1293462",
+      "7964641",
+      "1483990",
+      "929706",
+      "2316306",
+      "262281",
+      "1837391",
+      "4637540",
+      "362665",
+      "6295280",
+      "363502",
+      "7698643",
+      "5266362",
+      "4390917",
+      "6882752",
+      "39127",
+      "4138953"
+    ],
+    "overlap": 0
+  },
+  "results": {
+    "development": {
+      "lexical": {
+        "recall_at_10": 0.2922857142857143,
+        "ndcg_at_10": 0.30377284014174,
+        "zero_hit_rate": 0.52,
+        "median_latency_ms": 0.6421461002901196,
+        "per_query": [
+          {
+            "query_id": "2087351",
+            "latency_ms": 0.15366706065833569,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6669138",
+            "latency_ms": 1.1870830785483122,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7034395",
+            "latency_ms": 0.14812499284744263,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "262538",
+            "latency_ms": 0.9287090506404638,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4541",
+            "latency_ms": 0.4771661479026079,
+            "recall_at_10": 0.3,
+            "ndcg_at_10": 0.5776759649682208,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1865528",
+            "latency_ms": 0.04695798270404339,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "330085",
+            "latency_ms": 0.6078330334275961,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "201826",
+            "latency_ms": 0.02287491224706173,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4191498",
+            "latency_ms": 2.4815418291836977,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.3154648767857287,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2754603",
+            "latency_ms": 0.8114168886095285,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1911861",
+            "latency_ms": 0.6519169546663761,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.7610549474692552,
+            "zero_hit": false
+          },
+          {
+            "query_id": "314046",
+            "latency_ms": 1.1708340607583523,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6562622",
+            "latency_ms": 3.310499945655465,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "671523",
+            "latency_ms": 0.0927499495446682,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.4540985407057151,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2547760",
+            "latency_ms": 0.017541926354169846,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "225358",
+            "latency_ms": 0.5963339935988188,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6046693",
+            "latency_ms": 1.63162499666214,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2414416",
+            "latency_ms": 0.4600409884005785,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1428577",
+            "latency_ms": 8.480000076815486,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2159343",
+            "latency_ms": 1.1678750161081553,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "238884",
+            "latency_ms": 0.13287505134940147,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.5959487077087238,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3802430",
+            "latency_ms": 2.2102079819887877,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7637257",
+            "latency_ms": 0.05941605195403099,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "21300",
+            "latency_ms": 0.03733299672603607,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "991317",
+            "latency_ms": 3.178708953782916,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.4932355239595741,
+            "zero_hit": false
+          },
+          {
+            "query_id": "795276",
+            "latency_ms": 5.030500004068017,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.6735439182299785,
+            "zero_hit": false
+          },
+          {
+            "query_id": "5766045",
+            "latency_ms": 2.150875050574541,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.8339912323981488,
+            "zero_hit": false
+          },
+          {
+            "query_id": "849548",
+            "latency_ms": 2.0536670926958323,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "60790",
+            "latency_ms": 0.038833124563097954,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7517090",
+            "latency_ms": 0.7440410554409027,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2050376",
+            "latency_ms": 1.6372089739888906,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7190321",
+            "latency_ms": 0.05337502807378769,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "367119",
+            "latency_ms": 0.5953339859843254,
+            "recall_at_10": 0.2,
+            "ndcg_at_10": 0.3391602052736162,
+            "zero_hit": false
+          },
+          {
+            "query_id": "399223",
+            "latency_ms": 0.11070910841226578,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "61109",
+            "latency_ms": 0.3065839409828186,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "234039",
+            "latency_ms": 1.349500147625804,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.3065735963827292,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1334089",
+            "latency_ms": 0.4287920892238617,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1427352",
+            "latency_ms": 1.4070000033825636,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "114270",
+            "latency_ms": 0.27562491595745087,
+            "recall_at_10": 0.2,
+            "ndcg_at_10": 0.3391602052736162,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1299540",
+            "latency_ms": 0.7335410919040442,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "91315",
+            "latency_ms": 0.029959017410874367,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3302512",
+            "latency_ms": 0.4170839674770832,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7780253",
+            "latency_ms": 1.6467501409351826,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.7871546029909718,
+            "zero_hit": false
+          },
+          {
+            "query_id": "4386005",
+            "latency_ms": 0.865209149196744,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5099255",
+            "latency_ms": 0.016625039279460907,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1228783",
+            "latency_ms": 0.05633290857076645,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4343862",
+            "latency_ms": 0.649500172585249,
+            "recall_at_10": 0.25,
+            "ndcg_at_10": 0.4125317798925535,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1084033",
+            "latency_ms": 0.02245791256427765,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "3436278",
+            "latency_ms": 1.5043329913169146,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "99080",
+            "latency_ms": 5.131749901920557,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "513007",
+            "latency_ms": 0.8289162069559097,
+            "recall_at_10": 0.1111111111111111,
+            "ndcg_at_10": 0.23504554941448538,
+            "zero_hit": false
+          },
+          {
+            "query_id": "5101206",
+            "latency_ms": 0.8648750372231007,
+            "recall_at_10": 0.2222222222222222,
+            "ndcg_at_10": 0.13869916163937138,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1696581",
+            "latency_ms": 0.2180000301450491,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3090090",
+            "latency_ms": 2.294125035405159,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4407013",
+            "latency_ms": 3.595625050365925,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7957459",
+            "latency_ms": 1.3661670964211226,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "3399928",
+            "latency_ms": 0.6347920279949903,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7065259",
+            "latency_ms": 1.2474581599235535,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "262201",
+            "latency_ms": 6.367458961904049,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4171912",
+            "latency_ms": 0.038207974284887314,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "350292",
+            "latency_ms": 0.2686248626559973,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.419665006636777,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2841086",
+            "latency_ms": 1.0003750212490559,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.3868528072345416,
+            "zero_hit": false
+          },
+          {
+            "query_id": "798373",
+            "latency_ms": 0.5934580694884062,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "801618",
+            "latency_ms": 0.10066688992083073,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "4341889",
+            "latency_ms": 2.382625127211213,
+            "recall_at_10": 0.42857142857142855,
+            "ndcg_at_10": 0.7054588554214805,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7317727",
+            "latency_ms": 0.40616700425744057,
+            "recall_at_10": 0.4666666666666667,
+            "ndcg_at_10": 0.7605591431973848,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1480440",
+            "latency_ms": 0.17616711556911469,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4958346",
+            "latency_ms": 0.4880409687757492,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "446310",
+            "latency_ms": 0.06779097020626068,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3589323",
+            "latency_ms": 0.04433398135006428,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1102709",
+            "latency_ms": 0.013709068298339844,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6937107",
+            "latency_ms": 2.4503329768776894,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1264863",
+            "latency_ms": 1.367832999676466,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4238061",
+            "latency_ms": 0.8844169788062572,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7143732",
+            "latency_ms": 0.02637505531311035,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6010354",
+            "latency_ms": 0.1496670302003622,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "176743",
+            "latency_ms": 1.2984999921172857,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6790177",
+            "latency_ms": 0.05633407272398472,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "3447318",
+            "latency_ms": 1.536916010081768,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2023874",
+            "latency_ms": 5.099041853100061,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6327663",
+            "latency_ms": 0.2692081034183502,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.6309297535714574,
+            "zero_hit": false
+          },
+          {
+            "query_id": "316302",
+            "latency_ms": 0.08454197086393833,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "320",
+            "latency_ms": 0.1665409654378891,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7845793",
+            "latency_ms": 2.240916946902871,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.6309297535714575,
+            "zero_hit": false
+          },
+          {
+            "query_id": "232068",
+            "latency_ms": 0.7672919891774654,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7664349",
+            "latency_ms": 0.2544592134654522,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "4619320",
+            "latency_ms": 7.571124937385321,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.23463936301137825,
+            "zero_hit": false
+          },
+          {
+            "query_id": "735182",
+            "latency_ms": 0.0438750721514225,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1952652",
+            "latency_ms": 1.3843330089002848,
+            "recall_at_10": 0.25,
+            "ndcg_at_10": 0.3903800499921017,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1183283",
+            "latency_ms": 1.0726249311119318,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.6735439182299785,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1886729",
+            "latency_ms": 0.03700004890561104,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2051133",
+            "latency_ms": 3.29783302731812,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "3980283",
+            "latency_ms": 0.48833293840289116,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "68674",
+            "latency_ms": 0.5119999404996634,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.8850729764703048,
+            "zero_hit": false
+          },
+          {
+            "query_id": "343758",
+            "latency_ms": 0.620249891653657,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5436840",
+            "latency_ms": 2.4743331596255302,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "90476",
+            "latency_ms": 1.7228750512003899,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.17723928678404774,
+            "zero_hit": false
+          },
+          {
+            "query_id": "5737912",
+            "latency_ms": 0.06479094736278057,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6367867",
+            "latency_ms": 1.1434161569923162,
+            "recall_at_10": 0.8,
+            "ndcg_at_10": 0.8687949224876583,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2591622",
+            "latency_ms": 2.7392921037971973,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.6052602440527058,
+            "zero_hit": false
+          }
+        ]
+      },
+      "translation": {
+        "recall_at_10": 0.3075995670995671,
+        "ndcg_at_10": 0.30537801307440876,
+        "zero_hit_rate": 0.48,
+        "median_latency_ms": 15.369521104730666,
+        "per_query": [
+          {
+            "query_id": "2087351",
+            "latency_ms": 26.607624953612685,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6669138",
+            "latency_ms": 19.490291830152273,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7034395",
+            "latency_ms": 5.320583935827017,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "262538",
+            "latency_ms": 18.646332900971174,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4541",
+            "latency_ms": 13.901124941185117,
+            "recall_at_10": 0.3,
+            "ndcg_at_10": 0.5894718996232325,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1865528",
+            "latency_ms": 1.134584192186594,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "330085",
+            "latency_ms": 24.86629202030599,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "201826",
+            "latency_ms": 12.657459126785398,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4191498",
+            "latency_ms": 16.372458077967167,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.38685280723454163,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2754603",
+            "latency_ms": 22.380333160981536,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1911861",
+            "latency_ms": 26.522916043177247,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.7610549474692552,
+            "zero_hit": false
+          },
+          {
+            "query_id": "314046",
+            "latency_ms": 11.745749972760677,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6562622",
+            "latency_ms": 13.390624895691872,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "671523",
+            "latency_ms": 14.479333069175482,
+            "recall_at_10": 0.6666666666666666,
+            "ndcg_at_10": 0.7434619002283402,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2547760",
+            "latency_ms": 14.995249919593334,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "225358",
+            "latency_ms": 15.293292002752423,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6046693",
+            "latency_ms": 14.938584063202143,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2414416",
+            "latency_ms": 10.471291840076447,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1428577",
+            "latency_ms": 22.798582911491394,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2159343",
+            "latency_ms": 17.75258406996727,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "238884",
+            "latency_ms": 15.325749991461635,
+            "recall_at_10": 0.16666666666666666,
+            "ndcg_at_10": 0.5030904516575294,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3802430",
+            "latency_ms": 25.941458996385336,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7637257",
+            "latency_ms": 14.02591704390943,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "21300",
+            "latency_ms": 28.52966613136232,
+            "recall_at_10": 0.25,
+            "ndcg_at_10": 0.16812753627111748,
+            "zero_hit": false
+          },
+          {
+            "query_id": "991317",
+            "latency_ms": 9.318208089098334,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.4932355239595741,
+            "zero_hit": false
+          },
+          {
+            "query_id": "795276",
+            "latency_ms": 23.146082879975438,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.6735439182299785,
+            "zero_hit": false
+          },
+          {
+            "query_id": "5766045",
+            "latency_ms": 11.581250000745058,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.3373519727104165,
+            "zero_hit": false
+          },
+          {
+            "query_id": "849548",
+            "latency_ms": 23.720958037301898,
+            "recall_at_10": 0.09090909090909091,
+            "ndcg_at_10": 0.22212662733508845,
+            "zero_hit": false
+          },
+          {
+            "query_id": "60790",
+            "latency_ms": 24.28649994544685,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7517090",
+            "latency_ms": 7.527999812737107,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2050376",
+            "latency_ms": 22.19225000590086,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7190321",
+            "latency_ms": 13.419958064332604,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "367119",
+            "latency_ms": 18.84208293631673,
+            "recall_at_10": 0.2,
+            "ndcg_at_10": 0.3391602052736162,
+            "zero_hit": false
+          },
+          {
+            "query_id": "399223",
+            "latency_ms": 13.294250005856156,
+            "recall_at_10": 0.16666666666666666,
+            "ndcg_at_10": 0.19092086617893467,
+            "zero_hit": false
+          },
+          {
+            "query_id": "61109",
+            "latency_ms": 12.432917021214962,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "234039",
+            "latency_ms": 10.908042080700397,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.3065735963827292,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1334089",
+            "latency_ms": 37.91924985125661,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.4306765580733931,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1427352",
+            "latency_ms": 8.88337497599423,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "114270",
+            "latency_ms": 14.548040926456451,
+            "recall_at_10": 0.2,
+            "ndcg_at_10": 0.3391602052736162,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1299540",
+            "latency_ms": 7.236208999529481,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "91315",
+            "latency_ms": 20.675665931776166,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.7977228895450267,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3302512",
+            "latency_ms": 1.4911249745637178,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7780253",
+            "latency_ms": 18.407583003863692,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.7871546029909718,
+            "zero_hit": false
+          },
+          {
+            "query_id": "4386005",
+            "latency_ms": 17.309333896264434,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5099255",
+            "latency_ms": 2.443250035867095,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1228783",
+            "latency_ms": 20.564332837238908,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4343862",
+            "latency_ms": 7.298208074644208,
+            "recall_at_10": 0.25,
+            "ndcg_at_10": 0.4125317798925535,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1084033",
+            "latency_ms": 19.837791100144386,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "3436278",
+            "latency_ms": 22.169542033225298,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "99080",
+            "latency_ms": 21.447874838486314,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "513007",
+            "latency_ms": 16.503625083714724,
+            "recall_at_10": 0.1111111111111111,
+            "ndcg_at_10": 0.23504554941448538,
+            "zero_hit": false
+          },
+          {
+            "query_id": "5101206",
+            "latency_ms": 27.455750154331326,
+            "recall_at_10": 0.2222222222222222,
+            "ndcg_at_10": 0.16917200913059097,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1696581",
+            "latency_ms": 18.270208965986967,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3090090",
+            "latency_ms": 22.30020798742771,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4407013",
+            "latency_ms": 16.811792040243745,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7957459",
+            "latency_ms": 7.1260828990489244,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "3399928",
+            "latency_ms": 11.139750014990568,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7065259",
+            "latency_ms": 10.313041973859072,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "262201",
+            "latency_ms": 7.607917068526149,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4171912",
+            "latency_ms": 1.0999580845236778,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.3868528072345416,
+            "zero_hit": false
+          },
+          {
+            "query_id": "350292",
+            "latency_ms": 20.677332999184728,
+            "recall_at_10": 0.16666666666666666,
+            "ndcg_at_10": 0.3026024134988135,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2841086",
+            "latency_ms": 20.44450002722442,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.3868528072345416,
+            "zero_hit": false
+          },
+          {
+            "query_id": "798373",
+            "latency_ms": 25.463582947850227,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "801618",
+            "latency_ms": 18.598541151732206,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "4341889",
+            "latency_ms": 16.60104119218886,
+            "recall_at_10": 0.2857142857142857,
+            "ndcg_at_10": 0.5476211732620682,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7317727",
+            "latency_ms": 19.188917009159923,
+            "recall_at_10": 0.4666666666666667,
+            "ndcg_at_10": 0.7791714369672127,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1480440",
+            "latency_ms": 7.1473747957497835,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4958346",
+            "latency_ms": 11.993999825790524,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "446310",
+            "latency_ms": 2.8640839736908674,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3589323",
+            "latency_ms": 22.309083957225084,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1102709",
+            "latency_ms": 14.896833105012774,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.1564262420075855,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6937107",
+            "latency_ms": 10.286291129887104,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1264863",
+            "latency_ms": 24.596000090241432,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4238061",
+            "latency_ms": 13.42341722920537,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7143732",
+            "latency_ms": 10.78500016592443,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6010354",
+            "latency_ms": 2.9804171063005924,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "176743",
+            "latency_ms": 16.02141698822379,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6790177",
+            "latency_ms": 11.237584054470062,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "3447318",
+            "latency_ms": 18.154541961848736,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2023874",
+            "latency_ms": 11.628000065684319,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.3868528072345416,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6327663",
+            "latency_ms": 7.881958037614822,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.4306765580733931,
+            "zero_hit": false
+          },
+          {
+            "query_id": "316302",
+            "latency_ms": 15.413292217999697,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "320",
+            "latency_ms": 8.105625165626407,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7845793",
+            "latency_ms": 13.33300000987947,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.6309297535714575,
+            "zero_hit": false
+          },
+          {
+            "query_id": "232068",
+            "latency_ms": 15.580083010718226,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.3868528072345416,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7664349",
+            "latency_ms": 26.434625033289194,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "4619320",
+            "latency_ms": 21.65566710755229,
+            "recall_at_10": 0.6666666666666666,
+            "ndcg_at_10": 0.6713860725233042,
+            "zero_hit": false
+          },
+          {
+            "query_id": "735182",
+            "latency_ms": 15.672625042498112,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1952652",
+            "latency_ms": 7.606375031173229,
+            "recall_at_10": 0.25,
+            "ndcg_at_10": 0.3903800499921017,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1183283",
+            "latency_ms": 7.520583923906088,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.6735439182299785,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1886729",
+            "latency_ms": 6.0832081362605095,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2051133",
+            "latency_ms": 22.115750005468726,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "3980283",
+            "latency_ms": 10.965416906401515,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.21840743681816419,
+            "zero_hit": false
+          },
+          {
+            "query_id": "68674",
+            "latency_ms": 19.87929199822247,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.8779157822651811,
+            "zero_hit": false
+          },
+          {
+            "query_id": "343758",
+            "latency_ms": 18.13383400440216,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5436840",
+            "latency_ms": 11.688790982589126,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "90476",
+            "latency_ms": 30.59920808300376,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5737912",
+            "latency_ms": 18.000041134655476,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6367867",
+            "latency_ms": 14.075541868805885,
+            "recall_at_10": 0.8,
+            "ndcg_at_10": 0.8687949224876583,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2591622",
+            "latency_ms": 17.652166076004505,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.8772153153380493,
+            "zero_hit": false
+          }
+        ]
+      }
+    },
+    "test": {
+      "lexical": {
+        "recall_at_10": 0.2786448222829802,
+        "ndcg_at_10": 0.27442146907877896,
+        "zero_hit_rate": 0.53,
+        "median_latency_ms": 0.9177294559776783,
+        "per_query": [
+          {
+            "query_id": "3066400",
+            "latency_ms": 0.9501250460743904,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5918329",
+            "latency_ms": 1.586665865033865,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.4692787260227565,
+            "zero_hit": false
+          },
+          {
+            "query_id": "271102",
+            "latency_ms": 0.5218330770730972,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6800229",
+            "latency_ms": 1.525958999991417,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6584354",
+            "latency_ms": 1.8225829117000103,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1854300",
+            "latency_ms": 0.34912489354610443,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1864948",
+            "latency_ms": 0.026541994884610176,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1998540",
+            "latency_ms": 0.31462498009204865,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7061170",
+            "latency_ms": 5.676707951352,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "309823",
+            "latency_ms": 0.6867500487715006,
+            "recall_at_10": 0.2857142857142857,
+            "ndcg_at_10": 0.5299108596201892,
+            "zero_hit": false
+          },
+          {
+            "query_id": "11734",
+            "latency_ms": 0.046042026951909065,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7404162",
+            "latency_ms": 2.542041940614581,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.8339912323981488,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6555358",
+            "latency_ms": 2.676083007827401,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "768073",
+            "latency_ms": 0.07820804603397846,
+            "recall_at_10": 0.75,
+            "ndcg_at_10": 0.4997239515294436,
+            "zero_hit": false
+          },
+          {
+            "query_id": "173421",
+            "latency_ms": 1.2701249215751886,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "124793",
+            "latency_ms": 0.026167137548327446,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "487332",
+            "latency_ms": 1.104624941945076,
+            "recall_at_10": 0.4,
+            "ndcg_at_10": 0.3730547994951488,
+            "zero_hit": false
+          },
+          {
+            "query_id": "470292",
+            "latency_ms": 3.632625099271536,
+            "recall_at_10": 0.25,
+            "ndcg_at_10": 0.34636279944883475,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6744997",
+            "latency_ms": 4.438124829903245,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "47314",
+            "latency_ms": 0.10120798833668232,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2926941",
+            "latency_ms": 3.7931250408291817,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.9060254355346824,
+            "zero_hit": false
+          },
+          {
+            "query_id": "5551949",
+            "latency_ms": 6.298125023022294,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1689249",
+            "latency_ms": 0.7534578908234835,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.4692787260227565,
+            "zero_hit": false
+          },
+          {
+            "query_id": "935011",
+            "latency_ms": 0.12308405712246895,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "973171",
+            "latency_ms": 0.8129999041557312,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.9550236580992474,
+            "zero_hit": false
+          },
+          {
+            "query_id": "548714",
+            "latency_ms": 0.3917079884558916,
+            "recall_at_10": 0.2,
+            "ndcg_at_10": 0.10209739512291165,
+            "zero_hit": false
+          },
+          {
+            "query_id": "49368",
+            "latency_ms": 3.800167003646493,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.7159094638067571,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2712206",
+            "latency_ms": 1.387417083606124,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4465000",
+            "latency_ms": 4.275790881365538,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "158642",
+            "latency_ms": 0.04379195161163807,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2000805",
+            "latency_ms": 0.01879199407994747,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5281641",
+            "latency_ms": 4.776166053488851,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2962373",
+            "latency_ms": 5.397374974563718,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "271288",
+            "latency_ms": 0.3058330621570349,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2743037",
+            "latency_ms": 0.15495787374675274,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2104973",
+            "latency_ms": 3.5403750371187925,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.3373519727104165,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3004401",
+            "latency_ms": 1.195874996483326,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.26406812257259094,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3171915",
+            "latency_ms": 1.4525000005960464,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6408300250397072,
+            "zero_hit": false
+          },
+          {
+            "query_id": "221565",
+            "latency_ms": 2.154666930437088,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "631782",
+            "latency_ms": 0.026625115424394608,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7958710",
+            "latency_ms": 2.4166670627892017,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.9799889788426704,
+            "zero_hit": false
+          },
+          {
+            "query_id": "85034",
+            "latency_ms": 0.01729186624288559,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6180755",
+            "latency_ms": 0.42262510396540165,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.38685280723454163,
+            "zero_hit": false
+          },
+          {
+            "query_id": "86842",
+            "latency_ms": 3.413332859054208,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "5623683",
+            "latency_ms": 0.04754099063575268,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1230824",
+            "latency_ms": 0.1516249030828476,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "89211",
+            "latency_ms": 0.03716698847711086,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1118",
+            "latency_ms": 3.4715000074356794,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "332414",
+            "latency_ms": 3.742791945114732,
+            "recall_at_10": 0.36363636363636365,
+            "ndcg_at_10": 0.4507140308948813,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1755462",
+            "latency_ms": 1.6565420664846897,
+            "recall_at_10": 0.25,
+            "ndcg_at_10": 0.3903800499921017,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3106732",
+            "latency_ms": 0.23170886561274529,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.6309297535714574,
+            "zero_hit": false
+          },
+          {
+            "query_id": "572764",
+            "latency_ms": 0.11616712436079979,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1750773",
+            "latency_ms": 1.9771659281104803,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.6309297535714574,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1265657",
+            "latency_ms": 0.045082997530698776,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1706818",
+            "latency_ms": 1.2645840179175138,
+            "recall_at_10": 0.25,
+            "ndcg_at_10": 0.3903800499921017,
+            "zero_hit": false
+          },
+          {
+            "query_id": "5554437",
+            "latency_ms": 1.767540816217661,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2803249",
+            "latency_ms": 0.027542002499103546,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1661236",
+            "latency_ms": 0.022999942302703857,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "736272",
+            "latency_ms": 0.02533290535211563,
+            "recall_at_10": 0.2,
+            "ndcg_at_10": 0.5449431188864663,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6461942",
+            "latency_ms": 1.3987920247018337,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "716685",
+            "latency_ms": 0.031708041206002235,
+            "recall_at_10": 0.625,
+            "ndcg_at_10": 0.5636584560703166,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2939956",
+            "latency_ms": 0.5070830229669809,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5198704",
+            "latency_ms": 0.12337509542703629,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1506320",
+            "latency_ms": 1.3063340447843075,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4614083",
+            "latency_ms": 5.92854106798768,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.4306765580733931,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2995882",
+            "latency_ms": 0.3287079744040966,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3667241",
+            "latency_ms": 3.273666836321354,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.3868528072345416,
+            "zero_hit": false
+          },
+          {
+            "query_id": "73854",
+            "latency_ms": 2.0770421251654625,
+            "recall_at_10": 0.1875,
+            "ndcg_at_10": 0.5702190054338127,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6797184",
+            "latency_ms": 0.03533298149704933,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7307091",
+            "latency_ms": 0.6124170031398535,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2045780",
+            "latency_ms": 1.8112920224666595,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7972619",
+            "latency_ms": 0.12812484055757523,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1071487",
+            "latency_ms": 0.040040817111730576,
+            "recall_at_10": 0.05263157894736842,
+            "ndcg_at_10": 0.25050132907122413,
+            "zero_hit": false
+          },
+          {
+            "query_id": "374101",
+            "latency_ms": 1.1358330957591534,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "102472",
+            "latency_ms": 0.01195911318063736,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "98789",
+            "latency_ms": 0.181540846824646,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "57564",
+            "latency_ms": 0.04295911639928818,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6212891",
+            "latency_ms": 2.8086251113563776,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.3154648767857287,
+            "zero_hit": false
+          },
+          {
+            "query_id": "4422411",
+            "latency_ms": 0.025833025574684143,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "3148524",
+            "latency_ms": 0.4967499990016222,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7810769",
+            "latency_ms": 1.9446250516921282,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6036450",
+            "latency_ms": 0.1311670057475567,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "335431",
+            "latency_ms": 2.9641669243574142,
+            "recall_at_10": 0.125,
+            "ndcg_at_10": 0.18915041363005022,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1293462",
+            "latency_ms": 0.3122498746961355,
+            "recall_at_10": 0.1,
+            "ndcg_at_10": 0.11004588314904008,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7964641",
+            "latency_ms": 3.1702499836683273,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1483990",
+            "latency_ms": 2.143249846994877,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "929706",
+            "latency_ms": 0.056165968999266624,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2316306",
+            "latency_ms": 0.8853338658809662,
+            "recall_at_10": 0.6,
+            "ndcg_at_10": 0.7622998844140534,
+            "zero_hit": false
+          },
+          {
+            "query_id": "262281",
+            "latency_ms": 1.1212080717086792,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6800614262493658,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1837391",
+            "latency_ms": 0.035750214010477066,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4637540",
+            "latency_ms": 1.1568341869860888,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "362665",
+            "latency_ms": 0.04420895129442215,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6295280",
+            "latency_ms": 2.6360000483691692,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "363502",
+            "latency_ms": 1.4005829580128193,
+            "recall_at_10": 0.375,
+            "ndcg_at_10": 0.5390031312763821,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7698643",
+            "latency_ms": 1.4995411038398743,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5266362",
+            "latency_ms": 4.632000112906098,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "4390917",
+            "latency_ms": 1.7803329974412918,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.2960819109658653,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6882752",
+            "latency_ms": 3.237917087972164,
+            "recall_at_10": 0.75,
+            "ndcg_at_10": 0.650481531094323,
+            "zero_hit": false
+          },
+          {
+            "query_id": "39127",
+            "latency_ms": 0.5756660830229521,
+            "recall_at_10": 0.1,
+            "ndcg_at_10": 0.39703521295870065,
+            "zero_hit": false
+          },
+          {
+            "query_id": "4138953",
+            "latency_ms": 0.1152919139713049,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          }
+        ]
+      },
+      "translation": {
+        "recall_at_10": 0.30935348499707765,
+        "ndcg_at_10": 0.28446185594286516,
+        "zero_hit_rate": 0.49,
+        "median_latency_ms": 16.371916513890028,
+        "per_query": [
+          {
+            "query_id": "3066400",
+            "latency_ms": 15.809416072443128,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5918329",
+            "latency_ms": 12.103833956643939,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.4692787260227565,
+            "zero_hit": false
+          },
+          {
+            "query_id": "271102",
+            "latency_ms": 17.305999994277954,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6800229",
+            "latency_ms": 10.637333150953054,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6584354",
+            "latency_ms": 7.92779098264873,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1854300",
+            "latency_ms": 25.07083397358656,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1864948",
+            "latency_ms": 14.128457987681031,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1998540",
+            "latency_ms": 28.72850000858307,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7061170",
+            "latency_ms": 23.719999939203262,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "309823",
+            "latency_ms": 11.568541871383786,
+            "recall_at_10": 0.2857142857142857,
+            "ndcg_at_10": 0.5275040264002238,
+            "zero_hit": false
+          },
+          {
+            "query_id": "11734",
+            "latency_ms": 15.806999988853931,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7404162",
+            "latency_ms": 8.253791835159063,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.8339912323981488,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6555358",
+            "latency_ms": 9.200125001370907,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "768073",
+            "latency_ms": 16.710084164515138,
+            "recall_at_10": 0.75,
+            "ndcg_at_10": 0.4997239515294436,
+            "zero_hit": false
+          },
+          {
+            "query_id": "173421",
+            "latency_ms": 25.438833981752396,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "124793",
+            "latency_ms": 10.569666977971792,
+            "recall_at_10": 0.03260869565217391,
+            "ndcg_at_10": 0.33119451709951575,
+            "zero_hit": false
+          },
+          {
+            "query_id": "487332",
+            "latency_ms": 20.70908318273723,
+            "recall_at_10": 0.4,
+            "ndcg_at_10": 0.4270119657862514,
+            "zero_hit": false
+          },
+          {
+            "query_id": "470292",
+            "latency_ms": 13.264874927699566,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6744997",
+            "latency_ms": 10.080207837745547,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "47314",
+            "latency_ms": 20.109625067561865,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2926941",
+            "latency_ms": 12.552749831229448,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.6338412308988606,
+            "zero_hit": false
+          },
+          {
+            "query_id": "5551949",
+            "latency_ms": 28.511124895885587,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1689249",
+            "latency_ms": 18.480083905160427,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.2960819109658653,
+            "zero_hit": false
+          },
+          {
+            "query_id": "935011",
+            "latency_ms": 21.14208391867578,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "973171",
+            "latency_ms": 16.32816600613296,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.9493885684853096,
+            "zero_hit": false
+          },
+          {
+            "query_id": "548714",
+            "latency_ms": 19.69816698692739,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "49368",
+            "latency_ms": 16.093957936391234,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.7159094638067571,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2712206",
+            "latency_ms": 16.898333095014095,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4465000",
+            "latency_ms": 35.28279112651944,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "158642",
+            "latency_ms": 12.230749940499663,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2000805",
+            "latency_ms": 17.59945903904736,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5281641",
+            "latency_ms": 23.75616692006588,
+            "recall_at_10": 0.3333333333333333,
+            "ndcg_at_10": 0.1564262420075855,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2962373",
+            "latency_ms": 18.374291947111487,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "271288",
+            "latency_ms": 11.33079081773758,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2743037",
+            "latency_ms": 15.741749899461865,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2104973",
+            "latency_ms": 11.882708175107837,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "3004401",
+            "latency_ms": 17.55612506531179,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.23719771276929622,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3171915",
+            "latency_ms": 5.794915836304426,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6408300250397072,
+            "zero_hit": false
+          },
+          {
+            "query_id": "221565",
+            "latency_ms": 11.078415904194117,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "631782",
+            "latency_ms": 13.367459177970886,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.09751658939953338,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7958710",
+            "latency_ms": 24.735874962061644,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.9673387413348701,
+            "zero_hit": false
+          },
+          {
+            "query_id": "85034",
+            "latency_ms": 14.075250132009387,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6180755",
+            "latency_ms": 14.698291895911098,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "86842",
+            "latency_ms": 12.115624966099858,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "5623683",
+            "latency_ms": 21.680166013538837,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1230824",
+            "latency_ms": 11.178834130987525,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.21840743681816419,
+            "zero_hit": false
+          },
+          {
+            "query_id": "89211",
+            "latency_ms": 10.50979201681912,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1118",
+            "latency_ms": 22.671000100672245,
+            "recall_at_10": 0.1,
+            "ndcg_at_10": 0.25050132907122413,
+            "zero_hit": false
+          },
+          {
+            "query_id": "332414",
+            "latency_ms": 16.415667021647096,
+            "recall_at_10": 0.2727272727272727,
+            "ndcg_at_10": 0.418942457260821,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1755462",
+            "latency_ms": 28.507082955911756,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.33424620450682646,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3106732",
+            "latency_ms": 4.916958045214415,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "572764",
+            "latency_ms": 5.399584071710706,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1750773",
+            "latency_ms": 20.448458148166537,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.6309297535714574,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1265657",
+            "latency_ms": 17.3140000551939,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.4306765580733931,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1706818",
+            "latency_ms": 33.47783302888274,
+            "recall_at_10": 0.25,
+            "ndcg_at_10": 0.3903800499921017,
+            "zero_hit": false
+          },
+          {
+            "query_id": "5554437",
+            "latency_ms": 19.9475830886513,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2803249",
+            "latency_ms": 7.316624978557229,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1661236",
+            "latency_ms": 15.987458173185587,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "736272",
+            "latency_ms": 12.645666021853685,
+            "recall_at_10": 0.2,
+            "ndcg_at_10": 0.5449431188864663,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6461942",
+            "latency_ms": 18.06337502785027,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "716685",
+            "latency_ms": 7.970792008563876,
+            "recall_at_10": 0.625,
+            "ndcg_at_10": 0.5826550745777775,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2939956",
+            "latency_ms": 13.667082879692316,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5198704",
+            "latency_ms": 3.5765841603279114,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.38685280723454163,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1506320",
+            "latency_ms": 10.673666140064597,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4614083",
+            "latency_ms": 19.42408294416964,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.5,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2995882",
+            "latency_ms": 21.107791922986507,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "3667241",
+            "latency_ms": 13.872666982933879,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.20438239758848614,
+            "zero_hit": false
+          },
+          {
+            "query_id": "73854",
+            "latency_ms": 16.241290839388967,
+            "recall_at_10": 0.125,
+            "ndcg_at_10": 0.48211418716413645,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6797184",
+            "latency_ms": 24.10916588269174,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7307091",
+            "latency_ms": 12.199500110000372,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "2045780",
+            "latency_ms": 16.823917161673307,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7972619",
+            "latency_ms": 6.375624798238277,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "1071487",
+            "latency_ms": 25.659082923084497,
+            "recall_at_10": 0.05263157894736842,
+            "ndcg_at_10": 0.39703521295870065,
+            "zero_hit": false
+          },
+          {
+            "query_id": "374101",
+            "latency_ms": 4.940917016938329,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "102472",
+            "latency_ms": 1.6644999850541353,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "98789",
+            "latency_ms": 31.1230830848217,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "57564",
+            "latency_ms": 23.39374995790422,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "6212891",
+            "latency_ms": 29.233000008389354,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "4422411",
+            "latency_ms": 9.703999850898981,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "3148524",
+            "latency_ms": 21.5749170165509,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "7810769",
+            "latency_ms": 12.857167050242424,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.2890648263178878,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6036450",
+            "latency_ms": 19.919625017791986,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "335431",
+            "latency_ms": 17.890000017359853,
+            "recall_at_10": 0.25,
+            "ndcg_at_10": 0.25220055150673365,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1293462",
+            "latency_ms": 17.35966606065631,
+            "recall_at_10": 0.1,
+            "ndcg_at_10": 0.13886244387355454,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7964641",
+            "latency_ms": 10.773041052743793,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1483990",
+            "latency_ms": 19.128457875922322,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 1.0,
+            "zero_hit": false
+          },
+          {
+            "query_id": "929706",
+            "latency_ms": 19.161583855748177,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "2316306",
+            "latency_ms": 0.9121659677475691,
+            "recall_at_10": 0.6,
+            "ndcg_at_10": 0.7622998844140534,
+            "zero_hit": false
+          },
+          {
+            "query_id": "262281",
+            "latency_ms": 12.136332923546433,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6763553659666709,
+            "zero_hit": false
+          },
+          {
+            "query_id": "1837391",
+            "latency_ms": 15.86937508545816,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.4306765580733931,
+            "zero_hit": false
+          },
+          {
+            "query_id": "4637540",
+            "latency_ms": 19.28995898924768,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "362665",
+            "latency_ms": 4.09420789219439,
+            "recall_at_10": 1.0,
+            "ndcg_at_10": 0.6309297535714574,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6295280",
+            "latency_ms": 23.61612510867417,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "363502",
+            "latency_ms": 29.23266589641571,
+            "recall_at_10": 0.375,
+            "ndcg_at_10": 0.5390031312763821,
+            "zero_hit": false
+          },
+          {
+            "query_id": "7698643",
+            "latency_ms": 21.320957923308015,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          },
+          {
+            "query_id": "5266362",
+            "latency_ms": 24.584375089034438,
+            "recall_at_10": 0.5,
+            "ndcg_at_10": 0.6131471927654584,
+            "zero_hit": false
+          },
+          {
+            "query_id": "4390917",
+            "latency_ms": 17.3122501000762,
+            "recall_at_10": 0.6666666666666666,
+            "ndcg_at_10": 0.6713860725233042,
+            "zero_hit": false
+          },
+          {
+            "query_id": "6882752",
+            "latency_ms": 9.643583791330457,
+            "recall_at_10": 0.75,
+            "ndcg_at_10": 0.650481531094323,
+            "zero_hit": false
+          },
+          {
+            "query_id": "39127",
+            "latency_ms": 20.217458019033074,
+            "recall_at_10": 0.1,
+            "ndcg_at_10": 0.39703521295870065,
+            "zero_hit": false
+          },
+          {
+            "query_id": "4138953",
+            "latency_ms": 21.650291979312897,
+            "recall_at_10": 0.0,
+            "ndcg_at_10": 0.0,
+            "zero_hit": true
+          }
+        ]
+      }
+    }
+  },
+  "environment": {
+    "python": "3.14.2",
+    "numpy": "2.4.2"
+  },
+  "limitations": [
+    "Recall/nDCG are conditional on judged documents present in this supplied collection; eligibility excludes queries without positives.",
+    "A small deterministic sample of long German benchmark queries, not representative live user search.",
+    "No qrels entered alignment or document indexing. Parameters were fixed, not selected using held-out scores.",
+    "Source notebook describes corpus lineage, but exact original benchmark/parallel-text licensing metadata is incomplete; raw files and derived index are not redistributed."
+  ]
+}

@@ -1,6 +1,8 @@
 import math,unittest
-from retrieval import BM25,align,expand,quality
+from retrieval import BM25,align,expand,quality,record_lines
 class Tests(unittest.TestCase):
+ def test_line_aligned_corpus_preserves_embedded_carriage_returns(self):
+  self.assertEqual(record_lines(b'one\rinside\ntwo\n'),['one\rinside','two'])
  def test_bm25_ranking_and_missing_words(self):
   b=BM25({'a':'gold gold market','b':'apple fruit','c':'gold mining'});self.assertEqual(b.search({'gold':1})[0][0],'a');self.assertEqual(b.search({'unknown':1}),[]);self.assertEqual(b.search({'apple':1})[0][0],'b')
  def test_em_alignment_normalization_and_translation(self):
