@@ -21,9 +21,10 @@ Indexed 20,163 supplied English documents. Learned alignment from 2,000 sentence
 - lexical: held-out Recall@10 0.2786, nDCG@10 0.2744, zero-hit rate 53.0%, median query latency 0.92 ms.
 - translation: held-out Recall@10 0.3094, nDCG@10 0.2845, zero-hit rate 49.0%, median query latency 16.37 ms.
 
-## Resume wording
+## Resume bullets
 
-Built Cross-language Search, a reproducible local project demonstrating a local german-to-english search lab comparing lexical bm25 with translation expansion learned from a small parallel corpus. Use the numerical results above only with their dataset/evaluation limits; do not imply professional or live deployment outcomes.
+- Implemented BM25 inverted indexing and sparse IBM Model 1 translation expansion over 20,163 English documents and 2,000 parallel sentence pairs.
+- Evaluated 100 held-out German queries: Recall@10 increased from 0.2786 to 0.3094, with per-query relevance and latency evidence and no paid translation API.
 
 ## Limits and attribution
 
