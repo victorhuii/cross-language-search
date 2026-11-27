@@ -1,0 +1,32 @@
+{
+  "repo": "cross-language-search",
+  "title": "Cross-language Search",
+  "summary": "German-to-English BM25 retrieval with sparse IBM1 translation alignment and held-out relevance measurements.",
+  "image": "docs/assets/evaluation.png",
+  "image_kind": "Generated retrieval evaluation figure",
+  "architecture": "docs/ARCHITECTURE.md",
+  "portfolio": "docs/PORTFOLIO.md",
+  "ownership": "Independent educational study",
+  "evidence": "100 held-out queries; translation-expansion relevance and latency tradeoffs.",
+  "limitation": "Historical benchmark, long queries and modest sample; no state-of-the-art multilingual-search claim.",
+  "output": "site",
+  "deployment_doc": "docs/DEPLOYMENT.md",
+  "decisions_doc": "docs/DECISIONS.md",
+  "decisions": [
+    [
+      "Sparse classical retrieval and alignment",
+      "Make tokenization, weighting and translation behavior inspectable without paid APIs.",
+      "Small news-domain alignment can mismatch Wikipedia-derived documents."
+    ],
+    [
+      "LF-delimited corpus parsing",
+      "Preserve embedded carriage returns without shifting parallel sentence alignment.",
+      "Source-format assumptions still require validation."
+    ],
+    [
+      "Held-out query IDs and per-query metrics",
+      "Keep evaluation judgments out of index/translation training.",
+      "Collection-conditional recall and incomplete judgments limit generalization."
+    ]
+  ]
+}
