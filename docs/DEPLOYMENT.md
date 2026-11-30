@@ -1,56 +1,21 @@
 # Deployment
 
-## Current public demo
+[Open the working browser search](https://cross-language-search.pages.dev). New queries execute lexical or translation-expanded BM25 over the complete frozen 20,163-document collection in a worker. This is no longer a recorded-only report.
 
-**Mode:** Recorded retrieval evaluation.
-
-Published to Cloudflare Pages. HTML, required assets, security headers and missing-API 404 behavior were verified.
-
-[Open recorded demo](https://cross-language-search.pages.dev)
-
-The Pages package is a **recorded-results demo**, not the full interactive application. It displays existing evidence and engineering choices. It has no API, uploads, new inference, live scans, trading or saved user state. The original local application remains available through the README.
-
-## Cloudflare Pages settings
-
-| Setting | Value |
-| --- | --- |
-| Repository | `victorhuii/cross-language-search` |
-| Production branch | `main` |
-| Framework | None / custom |
-| Root directory | Repository root |
-| Build command | `python3 scripts/build_demo.py` |
-| Output directory | `site` |
-
-Connect this repository in Workers & Pages, select Pages and import the Git repository. The committed `wrangler.jsonc` records the output directory; no credentials or account IDs are committed. Cloudflare supplies the deployed URL after a successful build. Do not add a guessed `pages.dev` URL to the profile.
-
-For a direct upload after local checks:
+Cloudflare Pages: repository root; build `python3 scripts/build_demo.py`; output `site`. No backend, database, API keys, runtime Python or training is required.
 
 ```sh
+npm ci --ignore-scripts
+npm test
 python3 scripts/build_demo.py
 python3 scripts/check_demo.py
-npx wrangler pages project create --force cross-language-search --production-branch main
-npx wrangler pages deploy --force site --project-name cross-language-search
+npx wrangler pages deploy --force site --project-name cross-language-search --branch main
 ```
 
-The `--force` option here selects the existing Pages command path when recent Wrangler versions default to Workers migration; it does not bypass application checks or overwrite a project. Run the project-create command only for a new Pages project. Use the actual returned deployment URL. Git-connected Pages builds automatically from subsequent pushes; direct uploads must be repeated after changes. The `demo package` workflow validates and uploads a download-only artifact; it does not deploy or store a Cloudflare token.
+Direct uploads require republishing after changes. GitHub CI tests and packages the app without Cloudflare credentials. The compatibility flag selects Pages rather than automatic Workers migration.
 
-## Full application hosting
+`browser/model.json` contains document lengths, fixed top-three alignment candidates and segment identities. The worker fetches segments on demand and verifies their SHA-256 before use. Its memory cache is bounded to 64 segments. Query text is processed in the browser; source-index requests vary with the required segments. Historical excerpts link their source articles and carry the data-license notice. See [attribution](../ATTRIBUTION.md). Raw parallel text, qrels, full source archives and executable pickle stay local.
 
-**Backend:** Python search service for new queries.
+To deliberately refresh from the trusted frozen artifact, use `scripts/export_browser.py --checkpoint PATH`. Normal builds do not load it, train an alignment model or touch the held-out query protocol. All exported data files are below the Pages per-asset size limit.
 
-**Storage/jobs:** Private index, translation tables and permitted source corpus; no database necessary for read-only search.
-
-**Remaining public-service work:** The index/corpus are ignored and their redistribution rights are unresolved. Clear hosted-use rights before provisioning them. The local HTTP server also needs bounded query concurrency and a production adapter.
-
-Static Pages does not execute the existing Python HTTP server or native C++ binaries. Reusing the local server with a public bind address is not sufficient production hardening. Use a supervised/containerized service for those runtimes, keep any secrets server-side, and enforce application-specific input/work limits. A Workers port would be a separate implementation and validation effort, not an automatic setting.
-
-## Release checks
-
-- Build/check the exact output directory; deploy only that directory.
-- Preserve ownership, source credits and historical/synthetic labels.
-- Verify returned HTTPS URL, expected assets, security headers and actual user paths after publishing.
-- For API-backed demos, test health, a real data request, exact-origin CORS and visible network errors.
-- Keep model artifacts, databases, raw datasets, credentials and private uploads outside the public static bundle.
-- Browser visual/audio/device QA was unavailable in this session. Automated checks do not establish that testing.
-
-References: [Cloudflare static HTML](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/), [build settings](https://developers.cloudflare.com/pages/configuration/build-configuration/), [headers](https://developers.cloudflare.com/pages/configuration/headers/), [asset limits](https://developers.cloudflare.com/pages/platform/limits/).
+Twenty-four independent query/method cases match Python top-ten IDs and scores within 0.000000000001. Worker/form tests exercise actual segment loading, new queries and errors. Interactive elapsed time includes network loading; it is not a new evaluation benchmark. Actual browser/device visual QA remains separate from DOM/worker/numerical checks.

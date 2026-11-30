@@ -1,10 +1,14 @@
 # Cross-language Search
 
 <!-- project-navigation:start -->
-[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Demo and deployment](docs/DEPLOYMENT.md) · [Recorded demo](https://cross-language-search.pages.dev)
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Demo and deployment](docs/DEPLOYMENT.md) · [Open app](https://cross-language-search.pages.dev)
 <!-- project-navigation:end -->
 
 A local German-to-English search lab comparing lexical BM25 with translation expansion learned from a small parallel corpus.
+
+## Use online
+
+[Search in your browser](https://cross-language-search.pages.dev). Enter a German query and compare lexical retrieval with translation expansion over all 20,163 documents. No Python installation or search backend is needed. Historical index segments load as required; this is not live web search.
 
 ## Run locally
 

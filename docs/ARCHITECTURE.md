@@ -31,3 +31,9 @@ flowchart TD
 100 held-out queries; translation-expansion relevance and latency tradeoffs. Historical benchmark, long queries and modest sample; no state-of-the-art multilingual-search claim.
 
 See [setup and recorded results](../README.md), [design choices](DECISIONS.md), and [portfolio notes](PORTFOLIO.md).
+
+## Working browser retrieval
+
+The hosted application runs the same lexical/BM25 and learned top-three translation expansion on new German queries. Numeric postings are divided into 256 token-hash segments; 79 document segments contain source-linked excerpts. A worker verifies each segment hash and keeps a bounded 64-segment memory cache. All 20,163 original documents retain their full-document lengths/postings, so shortening displayed excerpts does not change ranking. No raw bitext, qrels or Python pickle is served.
+
+Twenty-four independent query/method cases match Python top-ten IDs exactly, with maximum score difference below 0.000000000001. These are implementation checks; the original held-out evaluation and model parameters were not rerun or tuned. Reported interactive elapsed time includes segment loading and is not the original cached Python latency metric.
